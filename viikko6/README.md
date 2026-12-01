@@ -2,6 +2,10 @@
 
 ## Links
 
+### Week 6 Page
+
+http://195.148.21.231/viikko6/
+
 ### SearXNG
 
 http://195.148.21.231/salainenhakukone/
