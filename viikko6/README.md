@@ -20,21 +20,21 @@ http://fip-195-148-21-231.kaj.poutavm.fi
 
 ## Docker
 
-Docker was installed and the official
-searxng:latest container was deployed.
+Docker was installed and the official searxng:latest container was deployed.
 
 ## Reverse Proxy
 
-Nginx forwards requests from:
+Nginx was configured as a reverse proxy.
 
-/salainenhakukone/
+Requests to: http://195.148.21.231/salainenhakukone/
+are forwarded to the SearXNG Docker container running on port 8080.
 
-to the Docker container running on port 8080.
+Additional Nginx proxy rules were configured for SearXNG static resources, allowing the search interface to function correctly 
+through the reverse proxy.
 
 ## DNS
 
 srv006.dyn.oulu.net points to:
-
 195.148.21.231
 
 ## HTTPS
